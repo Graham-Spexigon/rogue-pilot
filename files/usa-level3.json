@@ -1,0 +1,466 @@
+{
+  "_meta": {
+    "country": "US",
+    "level": 3,
+    "levelName": "Advanced ops",
+    "type": "scenario",
+    "regulator": "FAA",
+    "framework": "14 CFR Part 107; FAA Reauthorization Act 2018",
+    "rulesCurrentAsOf": "2025-11-04",
+    "note": "Level 3 presents real-world scenarios requiring application of Part 107, airspace authorization, waivers, commercial vs recreational edge cases, and night operations. All four options are plausible.",
+    "version": "0.2.0",
+    "questionCount": 25
+  },
+  "questions": [
+    {
+      "id": "us-l3-001",
+      "country": "US",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You are a Part 107 remote pilot planning to fly at 200 ft AGL for a real estate shoot near a regional airport in Class D airspace. The LAANC grid shows a ceiling of 0 ft for your location. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Fly below 0 ft — a 0 ft ceiling means ground-level operations only are permitted"},
+        {"id":"b","text":"Fly anyway because LAANC grids are advisory, not mandatory"},
+        {"id":"c","text":"Apply for a manual Part 107 airspace authorization through FAA DroneZone and wait for approval"},
+        {"id":"d","text":"Call the tower, get verbal permission, and proceed to fly"}
+      ],
+      "answer": "c",
+      "explanation": "A LAANC ceiling of 0 ft means automated authorization cannot be granted. You must apply for a manual airspace authorization via FAA DroneZone. A phone call to the tower is not a valid FAA authorization.",
+      "reference": "14 CFR § 107.41; FAA DroneZone; LAANC"
+    },
+    {
+      "id": "us-l3-002",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A marketing agency asks you to fly your drone over a crowded outdoor concert for promotional footage. You have a Part 107 certificate. Can you legally do this?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — a Part 107 certificate permits all commercial operations over crowds"},
+        {"id":"b","text":"No — flying over crowds requires either an FAA waiver or operating under Category 2/3 rules with appropriate equipment and site controls"},
+        {"id":"c","text":"Yes — provided you stay above 400 ft AGL where crowd density risk is low"},
+        {"id":"d","text":"Yes — if the concert organizer provides written permission"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 generally prohibits flight over moving people not involved in the operation. Crowd overflight requires a waiver (14 CFR § 107.39) or compliance with Category 2 or 3 operations under Part 107 Subpart D, involving specific drone declarations and site controls.",
+      "reference": "14 CFR § 107.39; 14 CFR Part 107 Subpart D"
+    },
+    {
+      "id": "us-l3-003",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are flying a Part 107 mission at dusk. The sun has just set and civil twilight begins. Your drone does not have anti-collision lights. Can you continue flying?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — civil twilight is not night, so no lighting is required"},
+        {"id":"b","text":"Yes — for up to 30 minutes past sunset, standard daytime rules apply"},
+        {"id":"c","text":"No — anti-collision lighting visible for 3 statute miles is required during civil twilight and night"},
+        {"id":"d","text":"No — all drone flight is prohibited during civil twilight regardless of lighting"}
+      ],
+      "answer": "c",
+      "explanation": "Under Part 107, night operations (which include civil twilight) require anti-collision lighting visible for at least 3 statute miles. Without such lighting, you must land before civil twilight begins.",
+      "reference": "14 CFR § 107.29"
+    },
+    {
+      "id": "us-l3-004",
+      "country": "US",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You are flying a Part 107 mapping mission when a TFR goes active over your area due to a wildfire. You received no advance notice. What must you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue flying if you remain below 400 ft AGL — TFRs only affect manned aircraft"},
+        {"id":"b","text":"Land immediately and do not fly in the TFR area until it is cancelled"},
+        {"id":"c","text":"Continue for up to 15 minutes to safely conclude the mission"},
+        {"id":"d","text":"Climb above the TFR altitude and continue outside its vertical boundary"}
+      ],
+      "answer": "b",
+      "explanation": "TFRs apply to all aircraft including drones. A wildfire TFR (14 CFR § 91.137) prohibits all flight in the designated area. You must land immediately and may not resume until the TFR is lifted.",
+      "reference": "14 CFR § 91.137; 14 CFR Part 107"
+    },
+    {
+      "id": "us-l3-005",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "Your client asks you to capture footage of their new home by flying your drone inside the garage and hallways. You have a Part 107 certificate. What consideration is most important?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Indoor flights are not regulated by the FAA so no rules apply"},
+        {"id":"b","text":"Part 107 applies to all airspace including indoors, so you need a waiver for confined spaces"},
+        {"id":"c","text":"Indoor operations are outside FAA jurisdiction but you remain responsible for safety and any applicable state/local laws"},
+        {"id":"d","text":"You need a Part 107 certificate specifically endorsed for indoor operations"}
+      ],
+      "answer": "c",
+      "explanation": "FAA jurisdiction covers navigable airspace, which is generally outdoor airspace. Indoor drone flights are outside FAA regulatory scope, but pilots are still responsible for safety and must comply with any applicable state, local, or property rules.",
+      "reference": "FAA jurisdiction; 49 U.S.C. § 40102"
+    },
+    {
+      "id": "us-l3-006",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A news organization hires you under Part 107 to fly over the scene of a breaking news story where police have established a perimeter. A TFR has been issued. What are your options?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Proceed — First Amendment press freedoms override FAA TFR restrictions for news media"},
+        {"id":"b","text":"Land or stay outside the TFR. Contact the FAA or the relevant authority to see if a media exemption is available"},
+        {"id":"c","text":"Fly to the edge of the TFR and use a zoom lens to capture footage without entering"},
+        {"id":"d","text":"Enter the TFR below 50 ft AGL where FAA enforcement does not apply"}
+      ],
+      "answer": "b",
+      "explanation": "TFRs have no First Amendment exemption. No one may fly in a TFR without explicit FAA authorization. The correct action is to stay outside and seek official channels for possible media access.",
+      "reference": "14 CFR § 91.137; 14 CFR Part 107"
+    },
+    {
+      "id": "us-l3-007",
+      "country": "US",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You are a Part 107 pilot planning a survey at 350 ft AGL in Class E airspace at the surface (E-to-surface), which exists around a satellite airport with no control tower. What do you need?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Nothing — Class E airspace has no authorization requirement for Part 107 operations"},
+        {"id":"b","text":"A LAANC or DroneZone authorization, as Class E-to-surface is controlled airspace"},
+        {"id":"c","text":"A phone call to the nearest FSS (Flight Service Station)"},
+        {"id":"d","text":"An instrument rating on your pilot certificate"}
+      ],
+      "answer": "b",
+      "explanation": "Class E airspace that extends to the surface (E-to-surface) is controlled airspace. Part 107 requires FAA authorization for any operation in controlled airspace, obtained via LAANC or DroneZone.",
+      "reference": "14 CFR § 107.41; FAA airspace classification"
+    },
+    {
+      "id": "us-l3-008",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "Your visual observer tells you the drone is drifting toward a highway with moving traffic. You cannot see it from your position due to sun glare. What is the priority action?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Activate return-to-home and step to a new position to get visual"},
+        {"id":"b","text":"Based on the observer's guidance, immediately manoeuvre the drone away from the highway"},
+        {"id":"c","text":"Increase altitude to 400 ft AGL so it clears the traffic and you regain VLOS"},
+        {"id":"d","text":"Continue — the visual observer has visual and can serve as sole VLOS for the flight"}
+      ],
+      "answer": "b",
+      "explanation": "The visual observer's role is to assist the remote pilot. When alerted to a hazard, the remote pilot must act immediately on that information. The priority is to move the drone away from traffic without delay.",
+      "reference": "14 CFR § 107.33; 14 CFR § 107.37"
+    },
+    {
+      "id": "us-l3-009",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are a Part 107 remote pilot. During a commercial shoot, the aircraft owner's insurance lapses mid-project. Are you legally able to continue flying under Part 107?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — Part 107 does not require drone insurance of any kind"},
+        {"id":"b","text":"No — Part 107 mandates liability insurance for all commercial operations"},
+        {"id":"c","text":"Yes — but you must note the lapse in your pre-flight checklist"},
+        {"id":"d","text":"No — you must ground the drone until insurance is reinstated"}
+      ],
+      "answer": "a",
+      "explanation": "Part 107 does not require drone operators to carry liability insurance. That said, operating without insurance is a significant financial and legal risk — many clients and locations require it contractually.",
+      "reference": "14 CFR Part 107 (no insurance mandate)"
+    },
+    {
+      "id": "us-l3-010",
+      "country": "US",
+      "level": 3,
+      "category": "certification",
+      "type": "scenario",
+      "prompt": "A licensed private pilot wants to conduct commercial drone flights under Part 107. Must they take the full Part 107 knowledge test?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No — a private pilot certificate automatically satisfies Part 107 aeronautical knowledge requirements"},
+        {"id":"b","text":"Yes — all applicants must pass the standard Part 107 Aeronautical Knowledge Test regardless of pilot experience"},
+        {"id":"c","text":"No — they must complete a Part 107 online training course but not the proctored exam"},
+        {"id":"d","text":"Yes — but they may apply for a waiver reducing the required study hours"}
+      ],
+      "answer": "b",
+      "explanation": "All Part 107 remote pilot applicants must pass the Aeronautical Knowledge Test at an FAA-approved testing center, regardless of other pilot certificates held.",
+      "reference": "14 CFR § 107.61; 14 CFR § 107.63"
+    },
+    {
+      "id": "us-l3-011",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are flying a Part 107 mission 2 miles from a non-towered airport with no active Class D. A Cessna departs and is climbing toward your altitude. What must you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Hold your position — the Cessna pilot is responsible for see-and-avoid"},
+        {"id":"b","text":"Immediately yield the right of way and manoeuvre your drone clear of the Cessna's path"},
+        {"id":"c","text":"Descend to 50 ft AGL which is below the Cessna's normal climb profile"},
+        {"id":"d","text":"Activate your beacon light to alert the Cessna pilot and continue"}
+      ],
+      "answer": "b",
+      "explanation": "Unmanned aircraft must always yield right of way to manned aircraft under Part 107. You must take immediate action to clear the Cessna's path.",
+      "reference": "14 CFR § 107.37(a)"
+    },
+    {
+      "id": "us-l3-012",
+      "country": "US",
+      "level": 3,
+      "category": "remote_id",
+      "type": "scenario",
+      "prompt": "Your drone's built-in Remote ID module fails during a flight. You are outside a FRIA. What must you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue the flight — Remote ID is only checked on the ground"},
+        {"id":"b","text":"Land as soon as safely possible and do not fly the drone again until Remote ID is functioning"},
+        {"id":"c","text":"Fly only below 50 ft AGL where Remote ID enforcement does not apply"},
+        {"id":"d","text":"File an incident report with the FAA but continue the flight if the mission is time-sensitive"}
+      ],
+      "answer": "b",
+      "explanation": "Operating outside a FRIA without functioning Remote ID violates 14 CFR Part 89. You must land and ground the aircraft until Remote ID is restored or you can fly within a FRIA.",
+      "reference": "14 CFR Part 89; FAA Remote ID rule"
+    },
+    {
+      "id": "us-l3-013",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A Part 107 pilot is asked to fly FPV (first-person view) goggles only, with no visual observer, for an agricultural spray operation over an empty field. Is this permissible?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — agricultural operations are exempt from VLOS requirements under Part 107"},
+        {"id":"b","text":"No — FPV goggles alone do not satisfy the VLOS requirement; a visual observer who maintains unaided VLOS is required"},
+        {"id":"c","text":"Yes — FPV cameras are considered an extension of the pilot's visual system"},
+        {"id":"d","text":"Yes — if the drone weighs less than 25 kg and the field is fenced"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 requires the remote pilot or a designated visual observer to maintain unaided visual contact with the drone. FPV goggles do not satisfy this requirement. A separate visual observer who can see the drone with their own eyes is necessary.",
+      "reference": "14 CFR § 107.31; 14 CFR § 107.33"
+    },
+    {
+      "id": "us-l3-014",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are a Part 107 pilot hired by a company to inspect a cell tower. The tower is 520 ft tall. You need to fly at 600 ft AGL (80 ft above the tower top) to get the required angles. What is the regulatory status of this flight?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Prohibited — no Part 107 flight may exceed 400 ft AGL under any circumstances"},
+        {"id":"b","text":"Permitted — you may fly above 400 ft AGL when within 400 ft horizontally of the 520 ft structure"},
+        {"id":"c","text":"Permitted — commercial cell tower inspections are exempt from altitude limits"},
+        {"id":"d","text":"Permitted only if you obtain an altitude waiver from the FAA first"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 allows flight above 400 ft AGL when within 400 ft horizontally of a structure exceeding 400 ft. A 520 ft tower qualifies, and flying to 600 ft AGL (80 ft above the top) is permitted within that horizontal buffer.",
+      "reference": "14 CFR § 107.51(b)"
+    },
+    {
+      "id": "us-l3-015",
+      "country": "US",
+      "level": 3,
+      "category": "certification",
+      "type": "scenario",
+      "prompt": "A friend asks to borrow your Part 107 certified drone for a paid photography job. They hold a valid Part 107 certificate. Is this arrangement legal under Part 107?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No — drones may only be operated by their registered owner for commercial purposes"},
+        {"id":"b","text":"Yes — any Part 107 certificate holder may operate any registered drone for commercial purposes"},
+        {"id":"c","text":"Yes — but you must accompany them as visual observer"},
+        {"id":"d","text":"No — Part 107 certificates are tied to specific registered drones"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 certifies the pilot, not the drone. Any remote pilot with a valid certificate can operate any registered drone for commercial purposes. The certificate holder is responsible for the flight.",
+      "reference": "14 CFR Part 107; 14 CFR § 107.12"
+    },
+    {
+      "id": "us-l3-016",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are a Part 107 pilot. Halfway through a shoot, a person from the public walks up and asks you to stop flying because they find drones intrusive. Do you have to comply?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — anyone on the ground has the right to halt a drone flight over private property"},
+        {"id":"b","text":"No — if you are operating legally and not over private property without permission, you may continue"},
+        {"id":"c","text":"Yes — but only if they show you identification"},
+        {"id":"d","text":"No — only FAA personnel may order you to stop a Part 107 flight"}
+      ],
+      "answer": "b",
+      "explanation": "A member of the public cannot legally compel you to stop a lawful Part 107 operation. However, you should remain respectful, not harass or endanger anyone, and comply with requests from law enforcement. Privacy laws and local ordinances may also apply.",
+      "reference": "14 CFR Part 107; FAA preemption of airspace"
+    },
+    {
+      "id": "us-l3-017",
+      "country": "US",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You want to fly recreationally near a stadium during a major sporting event. You know there are stadium-specific flight restrictions. What must you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Stay below 400 ft AGL and you are exempt from stadium restrictions"},
+        {"id":"b","text":"Check for an active TFR covering the stadium (14 CFR § 91.145) and comply with its prohibitions"},
+        {"id":"c","text":"Call the stadium security office for permission before flying"},
+        {"id":"d","text":"Fly only before or after the event, not during it"}
+      ],
+      "answer": "b",
+      "explanation": "Major sporting events trigger TFRs under 14 CFR § 91.145 that prohibit drone flight within a defined radius (typically 3 NM) and altitude (up to 3,000 ft AGL). These apply regardless of altitude or recreational vs commercial use.",
+      "reference": "14 CFR § 91.145; FAA TFR guidance"
+    },
+    {
+      "id": "us-l3-018",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A Part 107 pilot wants to deliver a small package via drone in a suburban neighborhood. All other Part 107 conditions are met. Is this a standard Part 107 operation?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — package delivery is a standard commercial use under Part 107"},
+        {"id":"b","text":"No — drone delivery operations require FAA authorization beyond a standard Part 107 certificate"},
+        {"id":"c","text":"Yes — if the package weighs less than 5 lbs"},
+        {"id":"d","text":"Yes — as long as the delivery stays within VLOS"}
+      ],
+      "answer": "b",
+      "explanation": "Drone delivery (UAS package delivery) requires FAA approval under Part 135 (air carrier certification) or a specific UAS integration pilot program approval. A Part 107 certificate alone does not authorize commercial delivery services.",
+      "reference": "14 CFR Part 135; FAA UAS Integration Pilot Program"
+    },
+    {
+      "id": "us-l3-019",
+      "country": "US",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "You are conducting a commercial rooftop inspection in an urban area. During the flight, your drone's GPS loses signal and it begins drifting. What is the best immediate response?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Wait for GPS to re-acquire — most drones return to hover automatically"},
+        {"id":"b","text":"Switch to manual/attitude mode and manoeuvre to a safe landing point immediately"},
+        {"id":"c","text":"Climb to 400 ft AGL to improve GPS satellite reception"},
+        {"id":"d","text":"Activate return-to-home and let the drone navigate back autonomously"}
+      ],
+      "answer": "b",
+      "explanation": "A GPS failure in an urban environment is an emergency. The pilot must take manual control and land the drone at a safe location as quickly as possible. Return-to-home requires GPS and will not function reliably without it.",
+      "reference": "14 CFR Part 107; pilot-in-command responsibility"
+    },
+    {
+      "id": "us-l3-020",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A social media influencer asks you to film them skydiving from a plane. You would fly your Part 107 drone from the ground and film the skydiver as they descend. What is the key regulatory challenge?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"None — filming skydivers is a standard Part 107 operation"},
+        {"id":"b","text":"The skydiver is an aircraft and you must yield right of way, making close formation filming very difficult legally"},
+        {"id":"c","text":"You need a Part 107 waiver for night operations if the jump happens at dusk"},
+        {"id":"d","text":"The altitude required will exceed 400 ft AGL, requiring a certificate endorsement"}
+      ],
+      "answer": "d",
+      "explanation": "Filming a skydiver above 400 ft AGL requires either operating near a structure (not applicable here) or obtaining an FAA altitude waiver. The 400 ft ceiling is the primary regulatory barrier for this type of operation.",
+      "reference": "14 CFR § 107.51(b); 14 CFR § 107.200"
+    },
+    {
+      "id": "us-l3-021",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are a Part 107 pilot. Your employer asks you to fly a mission that you believe presents a genuine safety risk. What is your obligation?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Follow your employer's instructions — they assume legal liability as the operator"},
+        {"id":"b","text":"Refuse to conduct the flight if, in your judgment as remote pilot in command, it cannot be conducted safely"},
+        {"id":"c","text":"Conduct the flight but file a safety report with the FAA afterward"},
+        {"id":"d","text":"Ask your employer to sign a waiver and then proceed"}
+      ],
+      "answer": "b",
+      "explanation": "The remote pilot in command has final authority over and responsibility for the flight. Part 107 requires that no operation be conducted that poses an undue hazard to people or property. Employer pressure does not override that responsibility.",
+      "reference": "14 CFR § 107.19; 14 CFR § 107.23"
+    },
+    {
+      "id": "us-l3-022",
+      "country": "US",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You receive a LAANC authorization for Class C airspace up to 200 ft AGL. Partway through the flight, ATC contacts you on a handheld radio and asks you to descend to 100 ft. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Ignore it — your LAANC authorization has already been granted and ATC cannot change it"},
+        {"id":"b","text":"Comply with the ATC instruction immediately"},
+        {"id":"c","text":"Request clarification and do not descend until you confirm the ATC identity"},
+        {"id":"d","text":"Climb to 400 ft to exit Class C and resolve the situation outside controlled airspace"}
+      ],
+      "answer": "b",
+      "explanation": "When operating in controlled airspace under a LAANC authorization, you must comply with any ATC instructions. ATC retains the authority to issue additional directions for safety and traffic separation.",
+      "reference": "14 CFR § 107.41; FAA LAANC; ATC authority"
+    },
+    {
+      "id": "us-l3-023",
+      "country": "US",
+      "level": 3,
+      "category": "certification",
+      "type": "scenario",
+      "prompt": "You are a Part 107 pilot and your remote pilot certificate expired 3 months ago. A potential client offers you a paid job. What must you do before accepting?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Accept the job — certificates have a 90-day grace period after expiry"},
+        {"id":"b","text":"Pass the Part 107 recurrent knowledge test and receive your updated certificate before conducting any paid flight"},
+        {"id":"c","text":"Accept the job but disclose the expired certificate to the client"},
+        {"id":"d","text":"Accept only recreational work until the certificate renewal comes through"}
+      ],
+      "answer": "b",
+      "explanation": "A Part 107 certificate must be current before conducting any commercial UAS operation. There is no grace period after expiry. You must pass the recurrent knowledge test and receive your renewed certificate first.",
+      "reference": "14 CFR § 107.65; 14 CFR § 107.67"
+    },
+    {
+      "id": "us-l3-024",
+      "country": "US",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are conducting a Part 107 precision agriculture survey. The farmer, who is not a certified Part 107 pilot, wants to control the drone for a section of the flight while you observe. Is this permitted?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — the farmer owns the property and has authority over operations on their land"},
+        {"id":"b","text":"No — only a certificated remote pilot may manipulate the controls of a drone conducting a Part 107 operation"},
+        {"id":"c","text":"Yes — if you keep the remote pilot certificate visible and audible check-ins are maintained"},
+        {"id":"d","text":"Yes — the farmer can act as a visual observer and take control simultaneously"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 requires that the drone be under the direct control of a certificated remote pilot in command. Non-certificated persons may not manipulate the controls during a Part 107 operation, regardless of property ownership.",
+      "reference": "14 CFR § 107.12; 14 CFR § 107.19"
+    },
+    {
+      "id": "us-l3-025",
+      "country": "US",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "Your Part 107 drone crashes and causes $600 in damage to a neighbor's fence. No injuries occur. What are your reporting obligations to the FAA?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No FAA report required — the $600 damage is below the $500 threshold after subtracting your drone cost"},
+        {"id":"b","text":"Report to the FAA within 10 calendar days — property damage exceeding $500 (excluding the drone itself) triggers mandatory reporting"},
+        {"id":"c","text":"No FAA report required — injuries are what trigger mandatory reporting, not property damage"},
+        {"id":"d","text":"Report to the FAA within 24 hours using the Aviation Safety Hotline"}
+      ],
+      "answer": "b",
+      "explanation": "Part 107 requires reporting any accident that causes property damage of more than $500 (excluding the drone) within 10 calendar days. At $600 damage to the fence, this threshold is exceeded and a report to the FAA is mandatory.",
+      "reference": "14 CFR § 107.9"
+    }
+  ]
+}

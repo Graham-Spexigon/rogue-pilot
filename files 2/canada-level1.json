@@ -1,0 +1,556 @@
+{
+  "_meta": {
+    "country": "CA",
+    "level": 1,
+    "levelName": "Rec flyer",
+    "type": "multiple_choice",
+    "regulator": "Transport Canada",
+    "framework": "Canadian Aviation Regulations (CARs) Part IX",
+    "rulesCurrentAsOf": "2025-11-04",
+    "note": "Level 1 covers fundamentals every recreational drone operator should know. All questions are multiple choice with four options and one correct answer. References point to the governing rule for community review.",
+    "version": "0.2.0",
+    "questionCount": 30
+  },
+  "questions": [
+    {
+      "id": "ca-l1-001",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "In Canada, which drones must be registered with Transport Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "All drones, including toys" },
+        { "id": "b", "text": "Drones weighing 250 g up to 25 kg" },
+        { "id": "c", "text": "Only drones over 25 kg" },
+        { "id": "d", "text": "Only drones used for business" }
+      ],
+      "answer": "b",
+      "explanation": "Any drone weighing between 250 g and 25 kg must be registered before its first flight, whether you fly for fun or for work.",
+      "reference": "CARs Part IX, s. 901.02"
+    },
+    {
+      "id": "ca-l1-002",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "What is a microdrone in Canadian regulations?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "A drone under 250 g" },
+        { "id": "b", "text": "A drone under 1 kg" },
+        { "id": "c", "text": "A racing drone" },
+        { "id": "d", "text": "A drone with no camera" }
+      ],
+      "answer": "a",
+      "explanation": "Microdrones weigh less than 250 g. They do not require registration or a pilot certificate, but you still must fly them safely.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-003",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "When you weigh a drone to see if it needs registration, what counts toward the weight?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Just the airframe" },
+        { "id": "b", "text": "The drone plus the remote controller" },
+        { "id": "c", "text": "The drone plus anything attached, like a camera or cage" },
+        { "id": "d", "text": "Only the battery" }
+      ],
+      "answer": "c",
+      "explanation": "The controller does not count, but anything attached or carried, such as a camera or safety cage, is part of the weight.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-004",
+      "country": "CA",
+      "level": 1,
+      "category": "altitude",
+      "type": "multiple_choice",
+      "prompt": "What is the maximum altitude for standard drone operations in Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "60 m (200 ft) AGL" },
+        { "id": "b", "text": "122 m (400 ft) AGL" },
+        { "id": "c", "text": "150 m (500 ft) AGL" },
+        { "id": "d", "text": "There is no limit" }
+      ],
+      "answer": "b",
+      "explanation": "You must stay below 122 m (400 ft) above ground level unless Transport Canada authorizes higher. This is a universal rule.",
+      "reference": "CARs Part IX, s. 901.25"
+    },
+    {
+      "id": "ca-l1-005",
+      "country": "CA",
+      "level": 1,
+      "category": "airspace",
+      "type": "multiple_choice",
+      "prompt": "How far must you stay from a certified airport during basic operations?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "1.9 km" },
+        { "id": "b", "text": "3 km" },
+        { "id": "c", "text": "5.6 km (3 nautical miles)" },
+        { "id": "d", "text": "10 km" }
+      ],
+      "answer": "c",
+      "explanation": "Keep at least 5.6 km (3 nautical miles) from a certified airport unless you have permission to be closer.",
+      "reference": "CARs Part IX, s. 901.47"
+    },
+    {
+      "id": "ca-l1-006",
+      "country": "CA",
+      "level": 1,
+      "category": "airspace",
+      "type": "multiple_choice",
+      "prompt": "How far must you stay from a certified heliport during basic operations?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "1.9 km (1 nautical mile)" },
+        { "id": "b", "text": "5.6 km" },
+        { "id": "c", "text": "500 m" },
+        { "id": "d", "text": "10 km" }
+      ],
+      "answer": "a",
+      "explanation": "Keep at least 1.9 km (1 nautical mile) from a certified heliport unless authorized.",
+      "reference": "CARs Part IX, s. 901.47"
+    },
+    {
+      "id": "ca-l1-007",
+      "country": "CA",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "During basic operations, how far must you keep your drone from bystanders?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "5 m" },
+        { "id": "b", "text": "15 m" },
+        { "id": "c", "text": "30 m" },
+        { "id": "d", "text": "100 m" }
+      ],
+      "answer": "c",
+      "explanation": "Basic operations require staying at least 30 m horizontally from people who are not part of your operation.",
+      "reference": "CARs Part IX, basic operations"
+    },
+    {
+      "id": "ca-l1-008",
+      "country": "CA",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "What is the minimum age to hold a Pilot Certificate for Basic Operations?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "12" },
+        { "id": "b", "text": "14" },
+        { "id": "c", "text": "16" },
+        { "id": "d", "text": "18" }
+      ],
+      "answer": "b",
+      "explanation": "You must be at least 14 to hold a Basic Operations certificate. Advanced Operations requires age 16.",
+      "reference": "CARs Part IX, certification"
+    },
+    {
+      "id": "ca-l1-009",
+      "country": "CA",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "What does VLOS mean?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Very Low Operating Speed" },
+        { "id": "b", "text": "Visual Line of Sight" },
+        { "id": "c", "text": "Vertical Lift Operating System" },
+        { "id": "d", "text": "Verified Licensed Operator Status" }
+      ],
+      "answer": "b",
+      "explanation": "Visual Line of Sight means you can see your drone with your own eyes at all times, without binoculars or a screen.",
+      "reference": "CARs Part IX, s. 901.11"
+    },
+    {
+      "id": "ca-l1-010",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Which body regulates drone operations across Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "The RCMP" },
+        { "id": "b", "text": "NAV CANADA" },
+        { "id": "c", "text": "Transport Canada" },
+        { "id": "d", "text": "Your provincial government" }
+      ],
+      "answer": "c",
+      "explanation": "Transport Canada Civil Aviation sets and enforces the rules. NAV CANADA manages airspace access requests.",
+      "reference": "Aeronautics Act; CARs Part IX"
+    },
+    {
+      "id": "ca-l1-011",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "How much does it cost to register a drone with Transport Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Free" },
+        { "id": "b", "text": "$5 per drone" },
+        { "id": "c", "text": "$50 per drone" },
+        { "id": "d", "text": "$100 per year" }
+      ],
+      "answer": "b",
+      "explanation": "Registration is $5 per drone through the Drone Management Portal.",
+      "reference": "Transport Canada, Drone Management Portal"
+    },
+    {
+      "id": "ca-l1-012",
+      "country": "CA",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "Do you need a pilot certificate to fly a 200 g drone for fun?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, always" },
+        { "id": "b", "text": "No, it is under 250 g" },
+        { "id": "c", "text": "Only if it has a camera" },
+        { "id": "d", "text": "Only on weekends" }
+      ],
+      "answer": "b",
+      "explanation": "A 200 g drone is a microdrone. No certificate or registration is needed, though you must still fly safely.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-013",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Where do you register your drone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "At any Service Canada office" },
+        { "id": "b", "text": "Through the Transport Canada Drone Management Portal" },
+        { "id": "c", "text": "At the airport nearest you" },
+        { "id": "d", "text": "You do not need to register anywhere" }
+      ],
+      "answer": "b",
+      "explanation": "Registration is done online through Transport Canada's Drone Management Portal.",
+      "reference": "Transport Canada, Drone Management Portal"
+    },
+    {
+      "id": "ca-l1-014",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Once registered, what must you do with your registration number?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Memorize it only" },
+        { "id": "b", "text": "Mark it on the drone before you fly" },
+        { "id": "c", "text": "Email it to NAV CANADA" },
+        { "id": "d", "text": "Nothing, it stays on file" }
+      ],
+      "answer": "b",
+      "explanation": "You must mark the registration number on your drone so it is clearly visible before flying.",
+      "reference": "CARs Part IX, s. 901.05"
+    },
+    {
+      "id": "ca-l1-015",
+      "country": "CA",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "A wildfire is burning nearby and crews are using aircraft. Can you fly your drone there?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, to get good footage" },
+        { "id": "b", "text": "Yes, if you stay low" },
+        { "id": "c", "text": "No, never fly at the site of emergency operations" },
+        { "id": "d", "text": "Only with a camera under 12 MP" }
+      ],
+      "answer": "c",
+      "explanation": "Never fly at the site of emergency operations. Drones can ground firefighting aircraft and put lives at risk.",
+      "reference": "CARs Part IX, s. 901.41"
+    },
+    {
+      "id": "ca-l1-016",
+      "country": "CA",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "Can you fly your drone over a crowd at an advertised outdoor concert under basic operations?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, basic operations allow it" },
+        { "id": "b", "text": "No, advertised events require special authorization" },
+        { "id": "c", "text": "Yes, if you are over 18" },
+        { "id": "d", "text": "Yes, if the drone is under 1 kg" }
+      ],
+      "answer": "b",
+      "explanation": "Flying at advertised events needs special authorization from Transport Canada, even for microdrones.",
+      "reference": "CARs Part IX; SFOC requirements"
+    },
+    {
+      "id": "ca-l1-017",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Which set of regulations governs drones in Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "The Highway Traffic Act" },
+        { "id": "b", "text": "Canadian Aviation Regulations (CARs) Part IX" },
+        { "id": "c", "text": "The Radiocommunication Act" },
+        { "id": "d", "text": "The Criminal Code, Part XI" }
+      ],
+      "answer": "b",
+      "explanation": "Drones are governed by Part IX, Remotely Piloted Aircraft Systems, of the Canadian Aviation Regulations.",
+      "reference": "CARs Part IX"
+    },
+    {
+      "id": "ca-l1-018",
+      "country": "CA",
+      "level": 1,
+      "category": "airspace",
+      "type": "multiple_choice",
+      "prompt": "Can you fly in controlled airspace while holding only a Basic Operations certificate?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, anywhere" },
+        { "id": "b", "text": "No, basic operations are limited to uncontrolled airspace" },
+        { "id": "c", "text": "Yes, if you stay under 60 m" },
+        { "id": "d", "text": "Yes, on weekdays only" }
+      ],
+      "answer": "b",
+      "explanation": "Basic operations are restricted to uncontrolled airspace. Controlled airspace requires advanced certification and NAV CANADA permission.",
+      "reference": "CARs Part IX, basic vs advanced"
+    },
+    {
+      "id": "ca-l1-019",
+      "country": "CA",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "When can you fly your drone at night?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Never" },
+        { "id": "b", "text": "Any time, no special equipment needed" },
+        { "id": "c", "text": "If the drone has operating position lights you can see" },
+        { "id": "d", "text": "Only on a full moon" }
+      ],
+      "answer": "c",
+      "explanation": "Night flight is allowed if your drone has position lights that let you keep it in sight.",
+      "reference": "CARs Part IX, night operations"
+    },
+    {
+      "id": "ca-l1-020",
+      "country": "CA",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Above what weight does a drone need special permission from Transport Canada to fly?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "10 kg" },
+        { "id": "b", "text": "25 kg" },
+        { "id": "c", "text": "50 kg" },
+        { "id": "d", "text": "5 kg" }
+      ],
+      "answer": "b",
+      "explanation": "Drones over 25 kg, or any flight outside the standard rules, need special permission from Transport Canada.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-021",
+      "country": "CA",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "You fly a registered 800 g drone with no pilot certificate. What is the maximum fine an individual can face?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "$100" },
+        { "id": "b", "text": "$1,000" },
+        { "id": "c", "text": "$10,000" },
+        { "id": "d", "text": "There is no fine" }
+      ],
+      "answer": "b",
+      "explanation": "An individual can be fined up to $1,000 for flying without the required pilot certificate. Corporations face higher amounts.",
+      "reference": "CARs Part IX; Transport Canada penalties"
+    },
+    {
+      "id": "ca-l1-022",
+      "country": "CA",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "While flying, can you let your drone go out of sight behind a building and keep flying by camera?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, the camera counts as line of sight" },
+        { "id": "b", "text": "No, you must keep visual line of sight at all times" },
+        { "id": "c", "text": "Yes, for up to 5 minutes" },
+        { "id": "d", "text": "Yes, if a spotter watches the screen" }
+      ],
+      "answer": "b",
+      "explanation": "Standard operations require visual line of sight with your own eyes. A camera feed does not count.",
+      "reference": "CARs Part IX, s. 901.11"
+    },
+    {
+      "id": "ca-l1-023",
+      "country": "CA",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "You see a crewed aircraft approaching while your drone is airborne. What should you do?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Climb to get a better view of it" },
+        { "id": "b", "text": "Hold position and hope it passes" },
+        { "id": "c", "text": "Give way and land or move clear immediately" },
+        { "id": "d", "text": "Fly toward it to signal your presence" }
+      ],
+      "answer": "c",
+      "explanation": "Drones must always give way to crewed aircraft. Never operate in a way that could endanger another aircraft.",
+      "reference": "CARs Part IX, s. 901.45"
+    },
+    {
+      "id": "ca-l1-024",
+      "country": "CA",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "What must you be able to show if asked while flying a registered drone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Only your driver's licence" },
+        { "id": "b", "text": "Your pilot certificate and proof of registration" },
+        { "id": "c", "text": "The drone's purchase receipt" },
+        { "id": "d", "text": "Nothing is required" }
+      ],
+      "answer": "b",
+      "explanation": "You must be able to produce your pilot certificate and proof of registration when you fly.",
+      "reference": "CARs Part IX, s. 901.04"
+    },
+    {
+      "id": "ca-l1-025",
+      "country": "CA",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "How long must you wait to fly after consuming alcohol?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "1 hour" },
+        { "id": "b", "text": "8 hours" },
+        { "id": "c", "text": "12 hours" },
+        { "id": "d", "text": "There is no rule" }
+      ],
+      "answer": "c",
+      "explanation": "You must not fly within 12 hours of consuming alcohol, and never while impaired by alcohol or drugs.",
+      "reference": "CARs Part IX, s. 901.24"
+    },
+    {
+      "id": "ca-l1-026",
+      "country": "CA",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "You buy a 230 g drone. Do you need to register it with Transport Canada?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, all drones must be registered" },
+        { "id": "b", "text": "No, it is under 250 g" },
+        { "id": "c", "text": "Only if it has a camera" },
+        { "id": "d", "text": "Only if you fly it commercially" }
+      ],
+      "answer": "b",
+      "explanation": "A 230 g drone is a microdrone. It does not need registration, but every safety rule still applies to how you fly it.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-027",
+      "country": "CA",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Do you need a pilot certificate to fly a microdrone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, a Basic Operations certificate" },
+        { "id": "b", "text": "Yes, but only the online portion" },
+        { "id": "c", "text": "No certificate is required" },
+        { "id": "d", "text": "Only after your first 10 flights" }
+      ],
+      "answer": "c",
+      "explanation": "Microdrones under 250 g do not require a pilot certificate. You are still responsible for flying safely and legally.",
+      "reference": "Transport Canada, drone categories"
+    },
+    {
+      "id": "ca-l1-028",
+      "country": "CA",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Does the 122 m (400 ft) altitude limit apply to a microdrone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "No, microdrones have no altitude limit" },
+        { "id": "b", "text": "Yes, the altitude limit applies to all drones" },
+        { "id": "c", "text": "Only near airports" },
+        { "id": "d", "text": "Only if it weighs over 200 g" }
+      ],
+      "answer": "b",
+      "explanation": "Staying below 122 m (400 ft) is a universal rule. It applies no matter how light the drone is.",
+      "reference": "CARs Part IX, s. 901.25"
+    },
+    {
+      "id": "ca-l1-029",
+      "country": "CA",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Can you fly your microdrone over the crowd at an advertised festival without authorization?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, microdrones are exempt from event rules" },
+        { "id": "b", "text": "Yes, if you stay under 30 m" },
+        { "id": "c", "text": "No, advertised events require special authorization even for microdrones" },
+        { "id": "d", "text": "Yes, since it is so light" }
+      ],
+      "answer": "c",
+      "explanation": "Since April 2025, flying at advertised events such as festivals and concerts requires an SFOC, even for microdrones.",
+      "reference": "Transport Canada, SFOC requirements (April 2025)"
+    },
+    {
+      "id": "ca-l1-030",
+      "country": "CA",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Because a microdrone is so light, can you fly it close to a busy airport?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, light drones are no danger to aircraft" },
+        { "id": "b", "text": "No, you must never fly where you could endanger aircraft" },
+        { "id": "c", "text": "Yes, up to 1 km from the runway" },
+        { "id": "d", "text": "Yes, as long as it is daytime" }
+      ],
+      "answer": "b",
+      "explanation": "Light does not mean harmless. You must never operate any drone in a way that could endanger crewed aircraft, including near airports.",
+      "reference": "CARs Part IX, s. 901.45"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "_meta": {
+    "country": "CA",
+    "level": 3,
+    "levelName": "Advanced ops",
+    "type": "scenario",
+    "regulator": "Transport Canada",
+    "framework": "Canadian Aviation Regulations (CARs) Part IX",
+    "rulesCurrentAsOf": "2025-11-04",
+    "note": "Level 3 presents real-world scenarios requiring application of advanced operations rules, controlled airspace procedures, SFOC requirements, and multi-rule judgment. All four options are plausible.",
+    "version": "0.2.0",
+    "questionCount": 25
+  },
+  "questions": [
+    {
+      "id": "ca-l3-001",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You hold a Pilot Certificate – Advanced Operations. You want to fly your 1.2 kg drone at 80 m AGL within the control zone (CTR) of a busy Class C airport. What must you do before takeoff?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Nothing extra — your Advanced certificate covers all controlled airspace automatically"},
+        {"id":"b","text":"Obtain a NAV CANADA airspace authorization via the UAS Portal before flight"},
+        {"id":"c","text":"Call the airport's ground operations desk and verbally notify them"},
+        {"id":"d","text":"File a flight plan with Nav Canada and depart only if you receive no reply within 30 minutes"}
+      ],
+      "answer": "b",
+      "explanation": "An Advanced certificate is a prerequisite, but you must also obtain a specific NAV CANADA airspace authorization through the UAS Portal for each controlled airspace operation. A verbal call to ground ops is not sufficient.",
+      "reference": "CARs Part IX, s. 901.71; NAV CANADA UAS Portal"
+    },
+    {
+      "id": "ca-l3-002",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are conducting a commercial inspection over a highway using an advanced certificate. Partway through, a motorcycle stops under your flight path and the rider begins watching you. What is the correct action?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue — the rider chose to stop there and assumes the risk"},
+        {"id":"b","text":"Climb above 122 m to maintain a safe separation above the person"},
+        {"id":"c","text":"Reposition the drone so you are no longer over the bystander, or pause the flight"},
+        {"id":"d","text":"Ask a crew member to wave the motorcycle away and then continue"}
+      ],
+      "answer": "c",
+      "explanation": "You must not fly over uninvolved people without proper safety measures. The correct response is to stop the overflight of the bystander immediately — either by repositioning the drone or halting the flight until the person has moved.",
+      "reference": "CARs Part IX, advanced operations; s. 901.45"
+    },
+    {
+      "id": "ca-l3-003",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A production company hires you to fly your drone directly over a group of extras on a film set. You have an Advanced certificate. What additional authorization do you need?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No additional authorization — an Advanced certificate permits flight over people"},
+        {"id":"b","text":"A Special Flight Operations Certificate (SFOC) from Transport Canada"},
+        {"id":"c","text":"Signed consent forms from each extra, filed with Transport Canada"},
+        {"id":"d","text":"A NAV CANADA low-altitude corridor permit"}
+      ],
+      "answer": "b",
+      "explanation": "Flying directly over people who are not part of the drone crew, even on a controlled film set, requires an SFOC. An Advanced certificate alone does not authorize flight over crowds or uninvolved persons.",
+      "reference": "CARs Part IX, s. 901.71; SFOC requirements"
+    },
+    {
+      "id": "ca-l3-004",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You are flying near the edge of a control zone when ATC issues a NOTAM declaring a TFR over your area due to an approaching VIP movement. Your flight authorization was granted before the TFR was issued. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue — your pre-existing authorization takes precedence over the new TFR"},
+        {"id":"b","text":"Land immediately and do not fly again until the TFR is cancelled"},
+        {"id":"c","text":"Climb above the TFR altitude ceiling and continue"},
+        {"id":"d","text":"Contact NAV CANADA for clarification but continue flying while you wait"}
+      ],
+      "answer": "b",
+      "explanation": "A new TFR supersedes previously granted authorizations. You must land immediately and may not resume flight until the TFR has been lifted.",
+      "reference": "CARs Part I; NOTAM compliance; CARs Part IX"
+    },
+    {
+      "id": "ca-l3-005",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are a certified Advanced pilot planning a BVLOS (beyond visual line of sight) survey over a remote forest. Which step is required that is NOT needed for a standard advanced VLOS flight?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Carry a second registered drone as a backup"},
+        {"id":"b","text":"Obtain a Special Flight Operations Certificate (SFOC) from Transport Canada"},
+        {"id":"c","text":"File an IFR flight plan with NAV CANADA"},
+        {"id":"d","text":"Purchase additional liability insurance above $100,000"}
+      ],
+      "answer": "b",
+      "explanation": "BVLOS operations are beyond the standard rules. They require an SFOC, which involves a detailed safety case submitted to and approved by Transport Canada before flight.",
+      "reference": "CARs Part IX, s. 901.71; Transport Canada SFOC"
+    },
+    {
+      "id": "ca-l3-006",
+      "country": "CA",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "During a survey flight at 100 m AGL you notice your drone's battery indicator drops much faster than expected. You are 800 m from your takeoff point. What is the best course of action?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue to the next waypoint and then return — the battery estimate may be conservative"},
+        {"id":"b","text":"Begin returning immediately and land as soon as safely possible"},
+        {"id":"c","text":"Gain altitude to 122 m so you have more glide distance if power fails"},
+        {"id":"d","text":"Activate return-to-home and walk to the landing point to retrieve it"}
+      ],
+      "answer": "b",
+      "explanation": "Abnormal battery drain is a safety emergency. The pilot-in-command must act immediately to return and land the aircraft safely. Continuing to fly risks a total power failure in the air.",
+      "reference": "CARs Part IX, pilot-in-command responsibility; s. 901.24"
+    },
+    {
+      "id": "ca-l3-007",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You plan to fly at 60 m AGL on the outskirts of a city. The area looks like uncontrolled airspace on the sectional chart, but your NAV CANADA drone app shows a yellow advisory zone. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Proceed — yellow is advisory only and does not require action for flights under 90 m"},
+        {"id":"b","text":"Read the advisory details and follow any conditions or restrictions listed"},
+        {"id":"c","text":"Fly only in the morning before the advisory zone activates"},
+        {"id":"d","text":"Obtain an Advanced certificate before flying in any advisory zone"}
+      ],
+      "answer": "b",
+      "explanation": "An advisory zone may indicate noise-sensitive areas, wildlife, or other temporary conditions. You must review and comply with all conditions in the zone. Ignoring an advisory without reading it is negligent.",
+      "reference": "NAV CANADA Drone Site; CARs Part IX"
+    },
+    {
+      "id": "ca-l3-008",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are hired to deliver a 400 g package using your drone in a suburban area. Your drone with the package weighs 2.1 kg total. Which certification level do you need at minimum?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No certificate — delivery is recreational"},
+        {"id":"b","text":"Pilot Certificate – Basic Operations"},
+        {"id":"c","text":"Pilot Certificate – Advanced Operations"},
+        {"id":"d","text":"An SFOC only, no pilot certificate needed"}
+      ],
+      "answer": "c",
+      "explanation": "Commercial drone delivery in a suburban environment requires flying near or over people and structures, which falls under advanced operations. An Advanced certificate is the minimum; BVLOS delivery would also require an SFOC.",
+      "reference": "CARs Part IX, advanced operations; s. 901.71"
+    },
+    {
+      "id": "ca-l3-009",
+      "country": "CA",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "While flying an advanced operation, you witness a mid-air collision between your drone and a bird. The drone is damaged but lands safely. No one is injured and no property is damaged. What are your reporting obligations?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"No report is needed — birds are not aircraft and no damage threshold was met"},
+        {"id":"b","text":"Report to Transport Canada within 24 hours because a collision occurred"},
+        {"id":"c","text":"Document it in your flight log but no external report is required unless damage exceeds $10,000"},
+        {"id":"d","text":"File a TSB (Transportation Safety Board) report immediately"}
+      ],
+      "answer": "c",
+      "explanation": "The mandatory reporting threshold for drone accidents is serious injury, death, or property damage exceeding $10,000 (excluding the drone). A bird strike with no qualifying damage requires only internal documentation.",
+      "reference": "CARs Part IX, s. 901.30"
+    },
+    {
+      "id": "ca-l3-010",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You want to fly for a client at 90 m AGL inside a control zone around a small regional airport (Class D). You hold an Advanced certificate. What is the correct sequence of steps?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Log in to NAV CANADA UAS Portal, submit an authorization request, and wait for approval before flying"},
+        {"id":"b","text":"Call the airport tower, get verbal permission, and proceed to fly"},
+        {"id":"c","text":"Fly first and file a post-flight report with the tower to document the operation"},
+        {"id":"d","text":"Advanced operations in Class D airspace are banned at all times regardless of altitude"}
+      ],
+      "answer": "a",
+      "explanation": "You must submit and receive a formal airspace authorization via the NAV CANADA UAS Portal before conducting any operation in controlled airspace. Verbal tower permission is not a valid authorization.",
+      "reference": "CARs Part IX, s. 901.71; NAV CANADA UAS Portal"
+    },
+    {
+      "id": "ca-l3-011",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "A client wants drone footage of their ski resort during a busy holiday weekend. Skiers are spread across open runs beneath the planned flight path. You hold an Advanced certificate. What must you do to legally conduct this flight?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Fly only when skiers are off the run and use a spotter to clear the area"},
+        {"id":"b","text":"Obtain an SFOC for flight over uninvolved people in an uncontrolled area"},
+        {"id":"c","text":"Nothing extra — Advanced operations permit flying over people in recreational settings"},
+        {"id":"d","text":"Request a NAV CANADA drone zone overlay for the ski hill"}
+      ],
+      "answer": "b",
+      "explanation": "Flying over uninvolved people (skiers who are not crew) requires an SFOC. An Advanced certificate does not automatically authorize overflight of non-participating persons.",
+      "reference": "CARs Part IX; SFOC requirements"
+    },
+    {
+      "id": "ca-l3-012",
+      "country": "CA",
+      "level": 3,
+      "category": "certification",
+      "type": "scenario",
+      "prompt": "You pass your Advanced Operations online test but have not yet completed your flight review. A client urgently needs an inspection flight inside controlled airspace. Can you conduct the flight?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — the written test is the critical component and the flight review can follow later"},
+        {"id":"b","text":"Yes — you can fly in uncontrolled airspace only until the review is complete"},
+        {"id":"c","text":"No — you do not hold an Advanced certificate until both the written test and flight review are passed"},
+        {"id":"d","text":"Yes — conduct the flight and submit your flight review booking confirmation to Transport Canada"}
+      ],
+      "answer": "c",
+      "explanation": "A Pilot Certificate – Advanced Operations is only issued after both the knowledge exam and the flight review are successfully completed. Without the certificate, you cannot conduct advanced or controlled airspace operations.",
+      "reference": "CARs Part IX, s. 901.64"
+    },
+    {
+      "id": "ca-l3-013",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are doing a powerline inspection at 40 m AGL. Your visual observer loses sight of the drone behind some trees. What is the correct action?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Rely on the FPV camera feed to continue — the observer regaining sight is a secondary requirement"},
+        {"id":"b","text":"Continue for up to 60 seconds to give the observer time to reacquire visual contact"},
+        {"id":"c","text":"Stop the forward movement immediately and return the drone to where it was last visible"},
+        {"id":"d","text":"Increase altitude to 100 m so you can see it over the trees"}
+      ],
+      "answer": "c",
+      "explanation": "VLOS must be maintained at all times. If the visual observer loses sight, the pilot must stop forward progress and manoeuvre the drone back into the VLOS envelope immediately.",
+      "reference": "CARs Part IX, s. 901.11"
+    },
+    {
+      "id": "ca-l3-014",
+      "country": "CA",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "You are operating in a remote area when your drone's link drops and the aircraft begins its programmed return-to-home. A person has walked into the return path. What should you do first?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Let the autonomous system handle it — return-to-home is programmed to avoid obstacles"},
+        {"id":"b","text":"Regain control link as quickly as possible and manually manoeuvre away from the person"},
+        {"id":"c","text":"Wave and yell at the person to move — the drone cannot be overridden remotely"},
+        {"id":"d","text":"Notify Transport Canada via radio before taking any action"}
+      ],
+      "answer": "b",
+      "explanation": "The pilot-in-command must regain control and take positive action to protect people. Autonomous systems are not certified to guarantee obstacle avoidance, and the pilot is always responsible.",
+      "reference": "CARs Part IX, pilot-in-command responsibility"
+    },
+    {
+      "id": "ca-l3-015",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You are planning an aerial photography job in Class E airspace at 100 m AGL, well outside any control zone. You hold an Advanced certificate. What do you need before flying?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"A NAV CANADA airspace authorization — Class E is controlled airspace"},
+        {"id":"b","text":"An SFOC — all commercial flights require one"},
+        {"id":"c","text":"No additional authorization — Class E airspace above the control zone floor does not require RPAS authorization in this context"},
+        {"id":"d","text":"A flight plan filed with the nearest ATC unit"}
+      ],
+      "answer": "a",
+      "explanation": "Class E is controlled airspace. Any drone operation in controlled airspace requires an Advanced certificate AND a NAV CANADA airspace authorization, regardless of whether there is a control zone.",
+      "reference": "CARs Part IX, s. 901.71; NAV CANADA UAS Portal"
+    },
+    {
+      "id": "ca-l3-016",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are hired to photograph a new housing development. The client wants footage from 150 m AGL — above the standard 122 m ceiling. How can you legally conduct this flight?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Fly at 150 m — an Advanced certificate automatically permits higher altitudes"},
+        {"id":"b","text":"Apply for a Special Flight Operations Certificate (SFOC) authorizing the higher altitude"},
+        {"id":"c","text":"It is impossible to fly above 122 m in Canada under any circumstances"},
+        {"id":"d","text":"Fly at 150 m and file a post-flight altitude exceedance report with Transport Canada"}
+      ],
+      "answer": "b",
+      "explanation": "Altitudes above 122 m AGL require an SFOC from Transport Canada. The SFOC will specify the approved altitude and any conditions that must be met.",
+      "reference": "CARs Part IX, s. 901.25; SFOC"
+    },
+    {
+      "id": "ca-l3-017",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are managing a drone operation and want to assign a second pilot to take over the controls mid-flight without landing. Is this permitted?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — two Advanced pilots can share control during a single flight freely"},
+        {"id":"b","text":"Yes — but only one person may act as pilot-in-command at any given moment, and the handoff must be clearly communicated"},
+        {"id":"c","text":"No — once a flight begins, the original pilot must maintain control until landing"},
+        {"id":"d","text":"Yes — but only if both pilots hold an SFOC"}
+      ],
+      "answer": "b",
+      "explanation": "There can only be one pilot-in-command at any time, but control can be transferred between certified pilots as long as the handoff is clear and unambiguous. Both pilots must know who holds PIC authority at all times.",
+      "reference": "CARs Part IX, pilot-in-command"
+    },
+    {
+      "id": "ca-l3-018",
+      "country": "CA",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "You are flying a commercial operation when Environment Canada issues a severe thunderstorm watch for your area. Current weather is VFR with increasing cloud. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Continue flying until you can visually see the storm approaching"},
+        {"id":"b","text":"Finish the current flight segment and then reassess"},
+        {"id":"c","text":"Land and secure the drone — a watch means conditions could rapidly deteriorate"},
+        {"id":"d","text":"Climb to 122 m to stay above surface-level turbulence"}
+      ],
+      "answer": "c",
+      "explanation": "A severe thunderstorm watch indicates significant risk of rapidly deteriorating weather. Pilot-in-command responsibility requires erring on the side of safety. Continuing to fly risks loss of control in sudden winds or precipitation.",
+      "reference": "CARs Part IX, s. 901.24; pilot-in-command judgment"
+    },
+    {
+      "id": "ca-l3-019",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "A new drone pilot asks if they can use the same NAV CANADA airspace authorization their colleague was granted for the same location last month. What is the correct answer?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — authorizations for a location are reusable by any Advanced pilot"},
+        {"id":"b","text":"No — authorizations are issued for a specific pilot, drone, date, and time window"},
+        {"id":"c","text":"Yes — if the flight conditions are the same as when the original authorization was granted"},
+        {"id":"d","text":"Yes — but only if the original pilot gives written consent"}
+      ],
+      "answer": "b",
+      "explanation": "Airspace authorizations are tied to the specific applicant, drone, location, and time. They cannot be transferred or reused. Each pilot must obtain their own authorization for their own operation.",
+      "reference": "NAV CANADA UAS Portal; CARs Part IX, s. 901.71"
+    },
+    {
+      "id": "ca-l3-020",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are flying at 70 m AGL when a manned helicopter appears below you, flying toward you. What is the correct response?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Hold position — the helicopter pilot is responsible for collision avoidance at that altitude"},
+        {"id":"b","text":"Climb immediately to 122 m to get above the helicopter's flight path"},
+        {"id":"c","text":"Descend and manoeuvre clear of the helicopter's path immediately"},
+        {"id":"d","text":"Activate return-to-home and let the autopilot resolve the conflict"}
+      ],
+      "answer": "c",
+      "explanation": "Drones must always give way to crewed aircraft. You must take immediate positive action to remove your drone from the helicopter's path, which means descending and manoeuvring clear.",
+      "reference": "CARs Part IX, s. 901.45"
+    },
+    {
+      "id": "ca-l3-021",
+      "country": "CA",
+      "level": 3,
+      "category": "certification",
+      "type": "scenario",
+      "prompt": "Your Advanced Operations pilot certificate was issued when you were 16. You are now 20. Do you need to retake any exam or renew the certificate?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Yes — pilot certificates must be renewed every 5 years"},
+        {"id":"b","text":"No — Transport Canada drone pilot certificates do not expire and do not require renewal"},
+        {"id":"c","text":"Yes — you must pass the online knowledge test again at age 21"},
+        {"id":"d","text":"Yes — a recurrent flight review is required every 3 years"}
+      ],
+      "answer": "b",
+      "explanation": "Transport Canada drone pilot certificates do not have an expiry date and do not require renewal. However, you must stay current with any regulatory changes that affect your operations.",
+      "reference": "Transport Canada, drone pilot certification"
+    },
+    {
+      "id": "ca-l3-022",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are conducting a commercial bridge inspection. The bridge spans a river and you need to fly under the bridge deck, which is only 8 m above the water. What key authorization issue arises?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"None — flying under a structure is not regulated by Transport Canada"},
+        {"id":"b","text":"You need an SFOC because this is a complex operation beyond standard rules (confined space, proximity to structure)"},
+        {"id":"c","text":"You only need a NAV CANADA waterway overflight permit"},
+        {"id":"d","text":"A basic operations certificate is sufficient since the bridge is not an aerodrome"}
+      ],
+      "answer": "b",
+      "explanation": "Flying in confined spaces under a bridge deck is outside standard operations. This type of complex, high-risk operation requires an SFOC specifying the conditions and safety mitigations for the flight.",
+      "reference": "CARs Part IX, s. 901.71; SFOC"
+    },
+    {
+      "id": "ca-l3-023",
+      "country": "CA",
+      "level": 3,
+      "category": "airspace",
+      "type": "scenario",
+      "prompt": "You submit a NAV CANADA UAS Portal authorization request for a controlled airspace flight. The portal approves it automatically. You show up to fly and realize the approved altitude ceiling is lower than you need. What should you do?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Fly at the altitude you need — the portal ceiling is a suggestion, not a hard limit"},
+        {"id":"b","text":"Fly at the approved ceiling and adapt your mission to fit within those parameters"},
+        {"id":"c","text":"Submit a new manual authorization request for the altitude you actually need and wait for approval"},
+        {"id":"d","text":"Ask your visual observer to stand closer so you can judge altitude independently"}
+      ],
+      "answer": "c",
+      "explanation": "The portal-approved ceiling is a legally binding limit. If it does not suit your operation, you must submit a manual authorization request specifying your required altitude and obtain explicit approval before flying higher.",
+      "reference": "NAV CANADA UAS Portal; CARs Part IX, s. 901.71"
+    },
+    {
+      "id": "ca-l3-024",
+      "country": "CA",
+      "level": 3,
+      "category": "safety",
+      "type": "scenario",
+      "prompt": "Your drone collides with a power line and falls into a parking lot, damaging three parked cars. Total property damage is $15,000 and no one is injured. What are your obligations?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Leave the scene quickly — involvement could create legal liability"},
+        {"id":"b","text":"Contact the vehicle owners and your insurer but do not report to Transport Canada since no one was injured"},
+        {"id":"c","text":"Report the accident to Transport Canada as soon as possible and retain all records"},
+        {"id":"d","text":"File a report only with local police — Transport Canada only handles aviation accidents"}
+      ],
+      "answer": "c",
+      "explanation": "Property damage exceeding $10,000 triggers mandatory reporting to Transport Canada. You must report as soon as possible and retain all flight records. This is in addition to any insurance or legal obligations.",
+      "reference": "CARs Part IX, s. 901.30"
+    },
+    {
+      "id": "ca-l3-025",
+      "country": "CA",
+      "level": 3,
+      "category": "operations",
+      "type": "scenario",
+      "prompt": "You are planning a mapping mission over a large agricultural field. The field is in uncontrolled airspace and is 5 km long — far beyond normal visual range. You have an Advanced certificate. What must you obtain?",
+      "image": null,
+      "options": [
+        {"id":"a","text":"Nothing — an Advanced certificate in uncontrolled airspace has no distance restriction"},
+        {"id":"b","text":"A BVLOS SFOC, since the mission requires operating beyond visual line of sight"},
+        {"id":"c","text":"A Basic Operations certificate upgrade to cover long distances"},
+        {"id":"d","text":"A NAV CANADA corridor authorization for agricultural airspace"}
+      ],
+      "answer": "b",
+      "explanation": "Even in uncontrolled airspace, a 5 km mission exceeds visual line of sight. BVLOS operations always require an SFOC regardless of airspace class or certificate level.",
+      "reference": "CARs Part IX, s. 901.11; SFOC for BVLOS"
+    }
+  ]
+}

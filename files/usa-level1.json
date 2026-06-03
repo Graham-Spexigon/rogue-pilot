@@ -1,0 +1,556 @@
+{
+  "_meta": {
+    "country": "US",
+    "level": 1,
+    "levelName": "Rec flyer",
+    "type": "multiple_choice",
+    "regulator": "Federal Aviation Administration (FAA)",
+    "framework": "14 CFR Part 107 (commercial); Exception for Limited Recreational Operations, 49 USC 44809 (recreational)",
+    "rulesCurrentAsOf": "2026-06-01",
+    "note": "Level 1 covers fundamentals every recreational US drone operator should know. All questions are multiple choice with four options and one correct answer. References point to the governing rule or FAA page for community review.",
+    "version": "0.1.0",
+    "questionCount": 30
+  },
+  "questions": [
+    {
+      "id": "us-l1-001",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Which agency regulates drone operations in the United States?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "The FCC" },
+        { "id": "b", "text": "The Federal Aviation Administration (FAA)" },
+        { "id": "c", "text": "The Department of Homeland Security" },
+        { "id": "d", "text": "Your state DMV" }
+      ],
+      "answer": "b",
+      "explanation": "The FAA regulates all drone operations in US national airspace, for both recreational and commercial flyers.",
+      "reference": "FAA, getting started"
+    },
+    {
+      "id": "us-l1-002",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "Before flying recreationally outdoors, which test must you pass?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "The Part 107 knowledge exam" },
+        { "id": "b", "text": "A written exam at an FAA office" },
+        { "id": "c", "text": "The Recreational UAS Safety Test (TRUST)" },
+        { "id": "d", "text": "No test is required" }
+      ],
+      "answer": "c",
+      "explanation": "All recreational flyers must pass TRUST, regardless of how much their drone weighs.",
+      "reference": "FAA, recreational flyers; 49 USC 44809"
+    },
+    {
+      "id": "us-l1-003",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "How much does the TRUST test cost?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "It is free" },
+        { "id": "b", "text": "$5" },
+        { "id": "c", "text": "$25" },
+        { "id": "d", "text": "$150" }
+      ],
+      "answer": "a",
+      "explanation": "TRUST is free and taken online. You cannot fail it in the usual sense, but you must complete it before flying.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-004",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "What must you do with your TRUST completion proof?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Mail it to the FAA" },
+        { "id": "b", "text": "Carry it and show it if asked while flying" },
+        { "id": "c", "text": "Frame it at home" },
+        { "id": "d", "text": "Nothing, it is on file" }
+      ],
+      "answer": "b",
+      "explanation": "You must carry proof of TRUST completion and present it to law enforcement or the FAA on request.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-005",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "At what weight must a recreational drone be registered with the FAA?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Any weight, all drones" },
+        { "id": "b", "text": "0.55 lb (250 g) or more" },
+        { "id": "c", "text": "Over 5 lb" },
+        { "id": "d", "text": "Over 55 lb" }
+      ],
+      "answer": "b",
+      "explanation": "Recreational drones weighing 0.55 lb (250 g) or more must be registered before the first flight.",
+      "reference": "FAA, register your drone"
+    },
+    {
+      "id": "us-l1-006",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "How much is recreational drone registration, and how long is it valid?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "$5, valid 3 years" },
+        { "id": "b", "text": "$5, valid for life" },
+        { "id": "c", "text": "$25, valid 1 year" },
+        { "id": "d", "text": "Free, valid 3 years" }
+      ],
+      "answer": "a",
+      "explanation": "Recreational registration is $5, covers all the drones in your inventory, and is valid for 3 years.",
+      "reference": "FAA, register your drone"
+    },
+    {
+      "id": "us-l1-007",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "What is the minimum age to register a drone with the FAA?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "13" },
+        { "id": "b", "text": "16" },
+        { "id": "c", "text": "18" },
+        { "id": "d", "text": "21" }
+      ],
+      "answer": "a",
+      "explanation": "You must be 13 or older to register. If the owner is younger, someone 13 or older must register the drone.",
+      "reference": "FAA, register your drone"
+    },
+    {
+      "id": "us-l1-008",
+      "country": "US",
+      "level": 1,
+      "category": "altitude",
+      "type": "multiple_choice",
+      "prompt": "What is the maximum altitude for recreational drone flight in uncontrolled airspace?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "200 ft AGL" },
+        { "id": "b", "text": "400 ft AGL" },
+        { "id": "c", "text": "500 ft AGL" },
+        { "id": "d", "text": "No limit" }
+      ],
+      "answer": "b",
+      "explanation": "Stay at or below 400 ft above ground level in uncontrolled airspace unless the FAA authorizes higher.",
+      "reference": "FAA; 49 USC 44809"
+    },
+    {
+      "id": "us-l1-009",
+      "country": "US",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "What does it mean to keep your drone within visual line of sight?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "You can see it on your controller screen" },
+        { "id": "b", "text": "You can see it with your own eyes at all times" },
+        { "id": "c", "text": "It stays within 1 mile" },
+        { "id": "d", "text": "A camera tracks it" }
+      ],
+      "answer": "b",
+      "explanation": "You must be able to see the drone with your own eyes so you can spot and avoid other aircraft.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-010",
+      "country": "US",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "A crewed helicopter is flying low nearby. What is your responsibility?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Maintain altitude and hold" },
+        { "id": "b", "text": "Always give way to the crewed aircraft" },
+        { "id": "c", "text": "Fly up to film it" },
+        { "id": "d", "text": "Nothing, it must avoid you" }
+      ],
+      "answer": "b",
+      "explanation": "Drones must always yield the right of way to crewed aircraft. Land or move clear immediately.",
+      "reference": "FAA; 49 USC 44809"
+    },
+    {
+      "id": "us-l1-011",
+      "country": "US",
+      "level": 1,
+      "category": "airspace",
+      "type": "multiple_choice",
+      "prompt": "How do you get authorization to fly in controlled airspace near an airport?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Call the control tower directly" },
+        { "id": "b", "text": "Use LAANC or the FAA DroneZone authorization process" },
+        { "id": "c", "text": "No authorization is needed" },
+        { "id": "d", "text": "Email your local police" }
+      ],
+      "answer": "b",
+      "explanation": "Controlled airspace requires prior authorization, usually through LAANC, before you fly.",
+      "reference": "FAA, airspace authorization (LAANC)"
+    },
+    {
+      "id": "us-l1-012",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "Where do you register a drone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "At the airport" },
+        { "id": "b", "text": "Through FAA DroneZone online" },
+        { "id": "c", "text": "At the post office" },
+        { "id": "d", "text": "Through the drone manufacturer" }
+      ],
+      "answer": "b",
+      "explanation": "Drone registration is done online at FAA DroneZone.",
+      "reference": "FAA, register your drone"
+    },
+    {
+      "id": "us-l1-013",
+      "country": "US",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "Can you fly your drone over a crowd of people at a recreational flight?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, if you stay high" },
+        { "id": "b", "text": "Yes, crowds are fine" },
+        { "id": "c", "text": "No, do not fly over groups of people without authorization" },
+        { "id": "d", "text": "Only if the drone is under 1 lb" }
+      ],
+      "answer": "c",
+      "explanation": "Do not fly over people, moving vehicles, or crowds without proper authorization.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-014",
+      "country": "US",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "There is a wildfire and firefighting aircraft are operating. Can you fly there?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, to capture footage" },
+        { "id": "b", "text": "No, never fly near emergency response operations" },
+        { "id": "c", "text": "Yes, if you stay below 200 ft" },
+        { "id": "d", "text": "Only with a press pass" }
+      ],
+      "answer": "b",
+      "explanation": "Never fly near emergency response activities. A drone can ground firefighting aircraft and endanger lives. If you fly, they can't.",
+      "reference": "FAA; TFR rules"
+    },
+    {
+      "id": "us-l1-015",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "Which rule set applies if you want to fly a drone for a business or for pay?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "TRUST only" },
+        { "id": "b", "text": "14 CFR Part 107" },
+        { "id": "c", "text": "No rules apply to business use" },
+        { "id": "d", "text": "Only state law" }
+      ],
+      "answer": "b",
+      "explanation": "Commercial or non-recreational flight falls under Part 107, which requires a Remote Pilot Certificate.",
+      "reference": "FAA, 14 CFR Part 107"
+    },
+    {
+      "id": "us-l1-016",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "What is the minimum age for a Part 107 Remote Pilot Certificate?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "13" },
+        { "id": "b", "text": "16" },
+        { "id": "c", "text": "18" },
+        { "id": "d", "text": "21" }
+      ],
+      "answer": "b",
+      "explanation": "You must be at least 16 to hold a Part 107 Remote Pilot Certificate.",
+      "reference": "FAA, 14 CFR Part 107"
+    },
+    {
+      "id": "us-l1-017",
+      "country": "US",
+      "level": 1,
+      "category": "remote_id",
+      "type": "multiple_choice",
+      "prompt": "Which drones must broadcast Remote ID?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Only commercial drones" },
+        { "id": "b", "text": "Drones that are required to be registered" },
+        { "id": "c", "text": "Only drones over 5 lb" },
+        { "id": "d", "text": "No drones need Remote ID" }
+      ],
+      "answer": "b",
+      "explanation": "Any drone that must be registered must comply with Remote ID, whether flown for fun, business, or public safety.",
+      "reference": "FAA, Remote ID; 14 CFR Part 89"
+    },
+    {
+      "id": "us-l1-018",
+      "country": "US",
+      "level": 1,
+      "category": "airspace",
+      "type": "multiple_choice",
+      "prompt": "Which FAA app helps you check whether you can fly in a given location?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "B4UFLY" },
+        { "id": "b", "text": "FlightAware" },
+        { "id": "c", "text": "Google Maps" },
+        { "id": "d", "text": "There is no such app" }
+      ],
+      "answer": "a",
+      "explanation": "B4UFLY shows airspace restrictions, controlled airspace, and temporary flight restrictions before you fly.",
+      "reference": "FAA, B4UFLY"
+    },
+    {
+      "id": "us-l1-019",
+      "country": "US",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "Can you operate a drone after drinking alcohol?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, drones are not aircraft" },
+        { "id": "b", "text": "No, never fly under the influence of alcohol or drugs" },
+        { "id": "c", "text": "Yes, after one drink" },
+        { "id": "d", "text": "Only on private property" }
+      ],
+      "answer": "b",
+      "explanation": "Operating a drone under the influence of drugs or alcohol is prohibited.",
+      "reference": "FAA; 14 CFR Part 91/107"
+    },
+    {
+      "id": "us-l1-020",
+      "country": "US",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "What does a Part 107 pilot need to fly at night?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Nothing extra" },
+        { "id": "b", "text": "Anti-collision lighting visible for 3 statute miles" },
+        { "id": "c", "text": "A full moon" },
+        { "id": "d", "text": "A second pilot" }
+      ],
+      "answer": "b",
+      "explanation": "Part 107 night flight requires anti-collision lighting visible for at least 3 statute miles. Recreational night flyers must follow a CBO's lighting guidelines.",
+      "reference": "FAA, getting started; 14 CFR 107.29"
+    },
+    {
+      "id": "us-l1-021",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "You passed TRUST and registered for recreation. Can you now take a paid real estate photo job?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, TRUST covers paid work" },
+        { "id": "b", "text": "No, paid work requires a Part 107 certificate" },
+        { "id": "c", "text": "Yes, if it is under $500" },
+        { "id": "d", "text": "Yes, with a verbal client agreement" }
+      ],
+      "answer": "b",
+      "explanation": "Recreational rules do not cover paid or business flights. That work requires a Part 107 Remote Pilot Certificate.",
+      "reference": "FAA, recreational flyers; 14 CFR Part 107"
+    },
+    {
+      "id": "us-l1-022",
+      "country": "US",
+      "level": 1,
+      "category": "certification",
+      "type": "multiple_choice",
+      "prompt": "Does your TRUST completion expire?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, every year" },
+        { "id": "b", "text": "Yes, every 2 years" },
+        { "id": "c", "text": "No, TRUST does not expire" },
+        { "id": "d", "text": "It expires when you turn 18" }
+      ],
+      "answer": "c",
+      "explanation": "TRUST has no expiration. Keep your proof of completion to show when you fly.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-023",
+      "country": "US",
+      "level": 1,
+      "category": "registration",
+      "type": "multiple_choice",
+      "prompt": "The small UAS rules apply to drones under what weight?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Under 5 lb" },
+        { "id": "b", "text": "Under 25 lb" },
+        { "id": "c", "text": "Under 55 lb" },
+        { "id": "d", "text": "Under 100 lb" }
+      ],
+      "answer": "c",
+      "explanation": "The small UAS framework covers drones under 55 lb. Heavier drones need separate FAA handling.",
+      "reference": "FAA, 14 CFR Part 107"
+    },
+    {
+      "id": "us-l1-024",
+      "country": "US",
+      "level": 1,
+      "category": "operations",
+      "type": "multiple_choice",
+      "prompt": "You want to fly FPV with goggles. What does the FAA require?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Nothing, goggles satisfy line of sight" },
+        { "id": "b", "text": "A visual observer who keeps the drone in sight" },
+        { "id": "c", "text": "A waiver for every flight" },
+        { "id": "d", "text": "FPV is banned" }
+      ],
+      "answer": "b",
+      "explanation": "Goggles block your view of the drone, so you need a visual observer who maintains visual line of sight.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-025",
+      "country": "US",
+      "level": 1,
+      "category": "safety",
+      "type": "multiple_choice",
+      "prompt": "What can happen if you fly recreationally without passing TRUST?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Nothing, it is only a suggestion" },
+        { "id": "b", "text": "It is a violation of federal regulations and can lead to FAA penalties" },
+        { "id": "c", "text": "You lose your drone warranty" },
+        { "id": "d", "text": "Only a warning, never a penalty" }
+      ],
+      "answer": "b",
+      "explanation": "Flying recreationally without TRUST violates FAA rules and can result in enforcement and penalties, even for sub-250 g drones.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-026",
+      "country": "US",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "You fly a 230 g drone purely for fun. Do you need to register it?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, all drones must be registered" },
+        { "id": "b", "text": "No, recreational drones under 250 g are exempt from registration" },
+        { "id": "c", "text": "Only if it has a camera" },
+        { "id": "d", "text": "Only if you fly above 200 ft" }
+      ],
+      "answer": "b",
+      "explanation": "A recreational drone under 250 g does not need registration. Other FAA rules still apply to how you fly it.",
+      "reference": "FAA, register your drone"
+    },
+    {
+      "id": "us-l1-027",
+      "country": "US",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Do you still need to pass TRUST to fly a sub-250 g drone recreationally?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "No, TRUST is only for heavier drones" },
+        { "id": "b", "text": "Yes, TRUST applies to all recreational flyers regardless of weight" },
+        { "id": "c", "text": "Only if you fly in a city" },
+        { "id": "d", "text": "Only for drones with cameras" }
+      ],
+      "answer": "b",
+      "explanation": "TRUST is required for every recreational flyer, no matter how light the drone is.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-028",
+      "country": "US",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Does a sub-250 g recreational drone that is not registered need to broadcast Remote ID?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "Yes, all drones need Remote ID" },
+        { "id": "b", "text": "No, Remote ID applies to drones that must be registered" },
+        { "id": "c", "text": "Yes, but only at night" },
+        { "id": "d", "text": "Only near airports" }
+      ],
+      "answer": "b",
+      "explanation": "Remote ID applies to drones that are required to be registered. A sub-250 g recreational drone that is not registered is exempt.",
+      "reference": "FAA, Remote ID; 14 CFR Part 89"
+    },
+    {
+      "id": "us-l1-029",
+      "country": "US",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "Does the 400 ft altitude limit apply to a sub-250 g drone?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "No, light drones have no altitude limit" },
+        { "id": "b", "text": "Yes, the 400 ft limit applies regardless of weight" },
+        { "id": "c", "text": "Only in controlled airspace" },
+        { "id": "d", "text": "Only if it has a camera" }
+      ],
+      "answer": "b",
+      "explanation": "Altitude, line of sight, and airspace rules apply to all drones. Being under 250 g only removes the registration and Remote ID requirements.",
+      "reference": "FAA, recreational flyers"
+    },
+    {
+      "id": "us-l1-030",
+      "country": "US",
+      "level": 1,
+      "category": "microdrone",
+      "type": "multiple_choice",
+      "prompt": "You want to fly a 200 g drone for a paid client video. Do you need to register it?",
+      "image": null,
+      "options": [
+        { "id": "a", "text": "No, it is under 250 g" },
+        { "id": "b", "text": "Yes, Part 107 requires registration regardless of weight" },
+        { "id": "c", "text": "Only if the client asks" },
+        { "id": "d", "text": "Only if you fly above 400 ft" }
+      ],
+      "answer": "b",
+      "explanation": "The sub-250 g registration exemption is for recreational flights only. Under Part 107, every drone must be registered no matter how light.",
+      "reference": "FAA, register your drone; 14 CFR Part 107"
+    }
+  ]
+}
